@@ -1,0 +1,14 @@
+
+save/
+.DS_Store
+*.tgz
+*.zip
+*_save*
+output.save
+
+dose_rate_data/29_CT.*
+dose_rate_data/385_NM.*
+dose_rate_data/29_CT_2.46mm.*
+
+gate/gate_test037_pet/mac/old
+

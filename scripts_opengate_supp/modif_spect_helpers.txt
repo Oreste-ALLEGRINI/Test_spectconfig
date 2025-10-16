@@ -1,0 +1,16 @@
+#Remplacement des fenêtres par défaut du 177Lu
+
+if "177lu" in n or "lu177" in n:
+        #channels = [
+        #    {"name": f"spectrum", "min": 3 * keV, "max": 515 * keV},
+        #    {"name": f"scatter1", "min": 84.75 * keV, "max": 101.7 * keV},
+        #    {"name": f"peak113", "min": 101.7 * keV, "max": 124.3 * keV},
+        #    {"name": f"scatter2", "min": 124.3 * keV, "max": 141.25 * keV},
+        #    {"name": f"scatter3", "min": 145.6 * keV, "max": 187.2 * keV},
+        #    {"name": f"peak208", "min": 187.2 * keV, "max": 228.8 * keV},
+        #    {"name": f"scatter4", "min": 228.8 * keV, "max": 270.4 * keV},
+        #]
+        channels = [
+		    {"name": f"spectrum", "min": 3 * keV, "max": 300 * keV},
+		    {"name": f"scatter", "min": 169.1 * keV, "max": 186.9 * keV},
+		    {"name": f"peak208", "min": 187.2 * keV, "max": 228.8 * keV},

@@ -1,0 +1,7 @@
+{
+    "scatter_activity": 3000000.0,
+    "angle_tolerance": 14.999999999999998,
+    "max_compton_level": 5,
+    "compton_splitting_factor": 300,
+    "rayleigh_splitting_factor": 300
+}

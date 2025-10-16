@@ -1,0 +1,13 @@
+ObjectType = Image
+NDims = 3
+BinaryData = True
+BinaryDataByteOrderMSB = False
+CompressedData = False
+TransformMatrix = 1 0 0 0 1 0 0 0 1
+Offset = -111.0951 -111.0951 -99.295100000000005
+CenterOfRotation = 0 0 0
+AnatomicalOrientation = RAI
+ElementSpacing = 2.2098 2.2098 2.2098
+DimSize = 103 103 92
+ElementType = MET_UCHAR
+ElementDataFile = NEMA_jaszczak_geom.raw

@@ -1,0 +1,18 @@
+stages:
+  - deploy
+
+image: ubuntu
+
+archive:
+  stage: deploy
+  script:
+    - apt-get update
+    - apt-get install -y git zip unzip
+    - echo ${CI_COMMIT_SHA} >> sha.log
+    - zip -r ${CI_COMMIT_SHA}.zip *
+    - mkdir artifact_zip
+    - mv ${CI_COMMIT_SHA}.zip artifact_zip/
+  artifacts:
+    name: ${CI_COMMIT_SHA}
+    paths:
+      - artifact_zip/*.zip

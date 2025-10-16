@@ -1,0 +1,13 @@
+ObjectType = Image
+NDims = 3
+BinaryData = True
+BinaryDataByteOrderMSB = False
+CompressedData = False
+TransformMatrix = 1 0 0 0 1 0 0 0 1
+Offset = -223.5 -223.5 -223.5
+CenterOfRotation = 0 0 0
+AnatomicalOrientation = RAI
+ElementSpacing = 3 3 3
+DimSize = 150 150 150
+ElementType = MET_DOUBLE
+ElementDataFile = test015_iec_5_edep.raw

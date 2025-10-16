@@ -1,0 +1,23 @@
+#Ajout d'un phase space actor sur le cristal 1 après SimulationStatisticsActor dans la fonction initialize_simulation(self, sim, visu):
+        # add phase space actor
+        phsp = phsp = sim.add_actor("PhaseSpaceActor", "PhaseSpace")
+        phsp.attached_to = f"{self.simu_name}_spect0_crystal"
+        phsp.attributes = [
+        "KineticEnergy",
+        "PostPosition",
+        "PrePosition",
+        "PrePositionLocal",
+        "ParticleName",
+        "PreDirection",
+        "PreDirectionLocal",
+        "PostDirection",
+        "TimeFromBeginOfEvent",
+        "GlobalTime",
+        "LocalTime",
+        "EventPosition",
+        "PDGCode",
+        ]
+        phsp.output_filename = "PhaseSpaceCristal1.root"
+        f = sim.add_filter("ParticleFilter", "f")
+        f.particle = "gamma"
+        phsp.filters.append(f)

@@ -1,0 +1,68 @@
+# modification de la fonction create_attenuation_image : modification de default_pixel_value à 0 car ne fonctionne pas si l'image n'est pas un CT + réécriture des paramètres d'entrée de la fonction create_photon_attenuation_image
+
+def create_attenuation_image(
+    ct_filename,
+    energy,
+    attenuation_filename,
+    size,
+    spacing,
+    labels_filename = None,
+    material_database = None,
+    translation=None,
+    verbose=False,
+):
+    # resample
+    image = itk.imread(ct_filename)
+    verbose and print(f"Resample CT image {ct_filename} to {size} and {spacing}")
+    image = resample_itk_image(
+        image,
+        size,
+        spacing,
+        default_pixel_value=0,
+        linear=False,
+        translation=translation,
+    )
+    itk.imwrite(image, attenuation_filename)
+
+    # mumap
+    verbose and print(f"Compute attenuation map for E={energy/g4_units.MeV} MeV")
+    attenuation_image = create_photon_attenuation_image(
+        attenuation_filename,
+        labels_filename= labels_filename,
+        energy=energy,
+        material_database=material_database,
+        database="EPDL",
+        verbose=False,
+        density_tol=0.05 * gate.g4_units.g_cm3,
+    )
+    itk.imwrite(attenuation_image, attenuation_filename)
+    
+    # Modification de la partie attenuation correction de la fonction pytomography_build_metadata_and_attenuation_map :
+    
+    # attenuation correction
+    if sc.phantom_config.image is not None:
+        # read CT image and resample like the reconstructed image
+        # for the moment MUST be same size and spacing than the projection images
+        # Important: take into account the translation of the phantom!
+        create_attenuation_image(
+            sc.phantom_config.image,
+            attenuation_energy,
+            output_folder / "mumap.mhd",
+            size,
+            spacing,
+            labels_filename=sc.phantom_config.labels,
+            material_database=sc.phantom_config.material_db,
+            translation=sc.phantom_config.translation,
+            verbose=True,
+        )
+        pytomography_set_attenuation_data(
+            metadata,
+            attenuation_energy,
+            output_folder / "mumap.mhd",
+            translation=sc.phantom_config.translation,
+            verbose=True,
+        )
+        verbose and print(
+            f"Build attenuation map with shape {size} in {output_folder / 'mumap.mhd'}"
+        )
+    

@@ -1,0 +1,13 @@
+ObjectType = Image
+NDims = 3
+BinaryData = True
+BinaryDataByteOrderMSB = False
+CompressedData = False
+TransformMatrix = -1 0 0 0 -1 0 0 0 1
+Offset = -77.766399999999976 26.485500999999999 -222.11490000000001
+CenterOfRotation = 0 0 0
+AnatomicalOrientation = LPI
+ElementSpacing = 3 3 3
+DimSize = 150 150 150
+ElementType = MET_DOUBLE
+ElementDataFile = test015_iec_5_edep_vox.raw

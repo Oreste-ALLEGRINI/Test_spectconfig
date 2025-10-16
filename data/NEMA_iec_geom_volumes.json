@@ -1,0 +1,118 @@
+{
+    "iec": {
+        "label": 1,
+        "material": "IEC_PLASTIC"
+    },
+    "iec_capillary_13mm_1": {
+        "label": 18,
+        "material": "G4_WATER"
+    },
+    "iec_capillary_17mm_2": {
+        "label": 20,
+        "material": "G4_WATER"
+    },
+    "iec_capillary_22mm_3": {
+        "label": 22,
+        "material": "G4_WATER"
+    },
+    "iec_capillary_28mm_4": {
+        "label": 26,
+        "material": "G4_WATER"
+    },
+    "iec_capillary_28mm_5": {
+        "label": 25,
+        "material": "G4_WATER"
+    },
+    "iec_capillary_37mm_0": {
+        "label": 28,
+        "material": "G4_WATER"
+    },
+    "iec_capillary_shell_13mm_1": {
+        "label": 17,
+        "material": "IEC_PLASTIC"
+    },
+    "iec_capillary_shell_17mm_2": {
+        "label": 19,
+        "material": "IEC_PLASTIC"
+    },
+    "iec_capillary_shell_22mm_3": {
+        "label": 21,
+        "material": "IEC_PLASTIC"
+    },
+    "iec_capillary_shell_28mm_4": {
+        "label": 24,
+        "material": "IEC_PLASTIC"
+    },
+    "iec_capillary_shell_28mm_5": {
+        "label": 23,
+        "material": "IEC_PLASTIC"
+    },
+    "iec_capillary_shell_37mm_0": {
+        "label": 27,
+        "material": "IEC_PLASTIC"
+    },
+    "iec_center_cylinder": {
+        "label": 3,
+        "material": "IEC_PLASTIC"
+    },
+    "iec_center_cylinder_hole": {
+        "label": 4,
+        "material": "G4_LUNG_ICRP"
+    },
+    "iec_interior": {
+        "label": 2,
+        "material": "G4_WATER"
+    },
+    "iec_sphere_13mm_1": {
+        "label": 16,
+        "material": "G4_WATER"
+    },
+    "iec_sphere_17mm_2": {
+        "label": 14,
+        "material": "G4_WATER"
+    },
+    "iec_sphere_22mm_3": {
+        "label": 12,
+        "material": "G4_WATER"
+    },
+    "iec_sphere_28mm_4": {
+        "label": 10,
+        "material": "G4_WATER"
+    },
+    "iec_sphere_28mm_5": {
+        "label": 9,
+        "material": "G4_WATER"
+    },
+    "iec_sphere_37mm_0": {
+        "label": 6,
+        "material": "G4_WATER"
+    },
+    "iec_sphere_shell_13mm_1": {
+        "label": 15,
+        "material": "IEC_PLASTIC"
+    },
+    "iec_sphere_shell_17mm_2": {
+        "label": 13,
+        "material": "IEC_PLASTIC"
+    },
+    "iec_sphere_shell_22mm_3": {
+        "label": 11,
+        "material": "IEC_PLASTIC"
+    },
+    "iec_sphere_shell_28mm_4": {
+        "label": 8,
+        "material": "IEC_PLASTIC"
+    },
+    "iec_sphere_shell_28mm_5": {
+        "label": 7,
+        "material": "IEC_PLASTIC"
+    },
+    "iec_sphere_shell_37mm_0": {
+        "label": 5,
+        "material": "IEC_PLASTIC"
+    },
+    "world": {
+        "label": 0,
+        "material": "G4_AIR"
+    }
+}

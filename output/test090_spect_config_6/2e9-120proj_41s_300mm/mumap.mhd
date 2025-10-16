@@ -1,0 +1,13 @@
+ObjectType = Image
+NDims = 3
+BinaryData = True
+BinaryDataByteOrderMSB = False
+CompressedData = False
+TransformMatrix = 1 0 0 0 1 0 0 0 1
+Offset = -279.19380000000001 -243.44569900000002 -279.28489999999999
+CenterOfRotation = 0 0 0
+AnatomicalOrientation = RAI
+ElementSpacing = 4.4199999999999999 4.4199999999999999 4.4199999999999999
+DimSize = 128 128 128
+ElementType = MET_FLOAT
+ElementDataFile = mumap.raw

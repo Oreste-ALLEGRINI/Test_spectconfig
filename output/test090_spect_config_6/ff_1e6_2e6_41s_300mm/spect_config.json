@@ -1,0 +1,130 @@
+{
+    "output_folder": "/media/DATA/NEMA_SPECT/Gate_module/test_spectconfig/output/test090_spect_config_6",
+    "output_basename": "projection.mhd",
+    "simu_name": "test090",
+    "number_of_threads": 30,
+    "output_folder_primary": "/media/DATA/NEMA_SPECT/Gate_module/test_spectconfig/output/test090_spect_config_6/primary",
+    "output_folder_scatter": "/media/DATA/NEMA_SPECT/Gate_module/test_spectconfig/output/test090_spect_config_6/scatter",
+    "detector_config": {
+        "available_models": [
+            "intevo",
+            "nm670"
+        ],
+        "model": "nm670",
+        "collimator": "megp",
+        "digitizer_function": {
+            "type": "function",
+            "module": "opengate.contrib.spect.ge_discovery_nm670",
+            "function_name": "add_digitizer"
+        },
+        "digitizer_channels": [
+            {
+                "name": "scatter1",
+                "min": 0.08475,
+                "max": 0.1017
+            },
+            {
+                "name": "peak113",
+                "min": 0.1017,
+                "max": 0.1243
+            },
+            {
+                "name": "scatter2",
+                "min": 0.1243,
+                "max": 0.14125000000000001
+            },
+            {
+                "name": "scatter3",
+                "min": 0.1456,
+                "max": 0.1872
+            },
+            {
+                "name": "peak208",
+                "min": 0.1872,
+                "max": 0.2288
+            },
+            {
+                "name": "scatter4",
+                "min": 0.2288,
+                "max": 0.2704
+            }
+        ],
+        "number_of_heads": 2,
+        "size": [
+            128,
+            128
+        ],
+        "spacing": [
+            4.42,
+            4.42
+        ],
+        "head_names": [
+            "test090_spect0",
+            "test090_spect1"
+        ],
+        "proj_names": [
+            "test090_digit0_projection",
+            "test090_digit1_projection"
+        ],
+        "garf_config": {
+            "pth_filename": null,
+            "batch_size": 100000.0,
+            "verbose_batch": true,
+            "gpu_mode": "auto",
+            "arf_actors": []
+        }
+    },
+    "phantom_config": {
+        "image": "/media/DATA/NEMA_SPECT/Gate_module/test_spectconfig/data/NEMA_iec_geom.mhd",
+        "labels": "/media/DATA/NEMA_SPECT/Gate_module/test_spectconfig/data/NEMA_iec_geom_labels.json",
+        "material_db": "/media/DATA/NEMA_SPECT/Gate_module/test_spectconfig/data/NEMA_iec_geom.db",
+        "density_tol": 3.1207545372303814e+17,
+        "translation": null
+    },
+    "source_config": {
+        "image": "/media/DATA/NEMA_SPECT/Gate_module/test_spectconfig/data/NEMA_iec_source.mhd",
+        "radionuclide": "177lu",
+        "total_activity": 0.003
+    },
+    "acquisition_config": {
+        "duration": 41000000000.0,
+        "radius": 300.0,
+        "number_of_angles": 120,
+        "available_starting_head_angles": {
+            "1": [
+                0.0
+            ],
+            "2": [
+                30.0,
+                210.0
+            ],
+            "3": [
+                0.0,
+                120.0,
+                240.0
+            ],
+            "4": [
+                0.0,
+                90.0,
+                180.0,
+                270.0
+            ]
+        }
+    },
+    "free_flight_config": {
+        "angle_tolerance": 0.2617993877991494,
+        "forced_direction_flag": true,
+        "angle_tolerance_min_distance": 60.0,
+        "max_compton_level": 5,
+        "compton_splitting_factor": 300,
+        "rayleigh_splitting_factor": 300,
+        "minimal_weight": 1e-30,
+        "primary_activity": 0.002,
+        "scatter_activity": 0.003,
+        "max_rejection": 10000,
+        "primary_unbiased_volumes": "detector",
+        "scatter_unbiased_volumes": "detector",
+        "scatter_kill_interacting_in_volumes": "detector",
+        "max_compton": 5
+    }
+}

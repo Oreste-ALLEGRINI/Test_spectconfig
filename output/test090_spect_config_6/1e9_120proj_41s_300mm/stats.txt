@@ -1,0 +1,73 @@
+{
+    "runs": {
+        "value": 3600,
+        "unit": null
+    },
+    "events": {
+        "value": 7393569955,
+        "unit": null
+    },
+    "tracks": {
+        "value": 7796396225,
+        "unit": null
+    },
+    "steps": {
+        "value": 829245311822,
+        "unit": null
+    },
+    "init": {
+        "value": 2.20926,
+        "unit": "s"
+    },
+    "duration": {
+        "value": 13.8489,
+        "unit": "h"
+    },
+    "pps": {
+        "value": 148297,
+        "unit": null
+    },
+    "tps": {
+        "value": 156377,
+        "unit": null
+    },
+    "sps": {
+        "value": 16632745,
+        "unit": null
+    },
+    "start_time": {
+        "value": "Thu Oct  9 13:54:22 2025",
+        "unit": null
+    },
+    "stop_time": {
+        "value": "Fri Oct 10 03:45:21 2025",
+        "unit": null
+    },
+    "sim_start_time": {
+        "value": 0.0,
+        "unit": "ps"
+    },
+    "sim_stop_time": {
+        "value": 41.0,
+        "unit": "s"
+    },
+    "threads": {
+        "value": 30,
+        "unit": null
+    },
+    "arch": {
+        "value": "Linux",
+        "unit": null
+    },
+    "python": {
+        "value": "3.11.11",
+        "unit": null
+    },
+    "track_types": {
+        "value": {
+            "e-": 402116973,
+            "gamma": 7394279252
+        },
+        "unit": null
+    }
+}

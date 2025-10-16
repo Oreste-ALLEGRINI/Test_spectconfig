@@ -1,0 +1,14 @@
+{
+    "jaszczak_cylinder": {
+        "label": 1,
+        "material": "JASZCZAK_PMMA"
+    },
+    "jaszczak_internal_cylinder": {
+        "label": 2,
+        "material": "G4_WATER"
+    },
+    "world": {
+        "label": 0,
+        "material": "G4_AIR"
+    }
+}

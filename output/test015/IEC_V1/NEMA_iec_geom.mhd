@@ -1,0 +1,13 @@
+ObjectType = Image
+NDims = 3
+BinaryData = True
+BinaryDataByteOrderMSB = False
+CompressedData = False
+TransformMatrix = 1 0 0 0 1 0 0 0 1
+Offset = -149.89510000000001 -79.895099000000002 -106.8951
+CenterOfRotation = 0 0 0
+AnatomicalOrientation = RAI
+ElementSpacing = 2.2098 2.2098 2.2098
+DimSize = 138 107 99
+ElementType = MET_UCHAR
+ElementDataFile = NEMA_iec_geom.raw
